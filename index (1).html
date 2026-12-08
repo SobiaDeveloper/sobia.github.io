@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobia Abdul-Ghaffar | GoHighLevel, n8n and AI Automation Builder</title>
+<meta name="description" content="16 working GoHighLevel, n8n and AI automations for one renovation company, each with a demo video. Watch the work, then message me.">
+<meta property="og:title" content="Sobia Abdul-Ghaffar | I build the automation behind the customer journey">
+<meta property="og:description" content="One company, the whole customer journey, a video for every step. GoHighLevel, n8n and Claude.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F1F5F8;--sheet:#FBFCFD;--ink:#16263A;--blue:#2B6CA3;--red:#C23B22;--grey:#566677;
+--display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;--body:"Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+--s1:.5rem;--s2:1rem;--s3:1.5rem;--s4:3rem;--s5:6rem;--max:68rem}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 1.0625rem/1.6 var(--body);color:var(--ink);background-color:var(--paper);
+background-image:linear-gradient(rgba(43,108,163,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(43,108,163,.07) 1px,transparent 1px);background-size:28px 28px}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--s3)}
+section{padding:var(--s5) 0 0}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1;margin:0}
+h1{font-size:clamp(3rem,9vw,6.25rem);letter-spacing:-.01em;max-width:13ch}
+h2{font-size:clamp(2.1rem,5vw,3.25rem);margin-bottom:var(--s2)}
+h3{font-size:1.65rem;font-weight:600;margin-bottom:var(--s1)}
+p{margin:0 0 var(--s2);max-width:62ch}
+.btn{display:inline-block;padding:.85rem 1.4rem;font:600 1rem var(--body);text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer}
+.btn.main{background:var(--ink);color:var(--paper)}
+.btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.todo{outline:2px dashed var(--red);color:var(--red);background:transparent;padding:0 .2em}
+.note{color:var(--grey);font-size:.95rem}
+header.top{padding:var(--s3) 0}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:var(--s2);flex-wrap:wrap}
+.who{font:700 1.5rem var(--display)}
+.hero{padding-top:var(--s4)}
+.hero p.lead{font-size:1.25rem;margin-top:var(--s3)}
+.tb{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));border:2px solid var(--ink);background:var(--sheet);margin-top:var(--s4)}
+.tb div{padding:var(--s2);border:1px solid var(--ink);margin:-1px 0 0 -1px}
+.tb dt{color:var(--grey);font-size:.85rem}
+.tb dd{margin:0;font:600 1.25rem var(--display)}
+.stages{list-style:none;margin:var(--s3) 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:var(--s2)}
+.stages li{border-top:5px solid var(--blue);padding-top:var(--s1);background:var(--sheet);padding:var(--s2)}
+.stages b{display:block;font:700 1.4rem var(--display)}
+.proj{display:grid;grid-template-columns:1.1fr 1fr;gap:var(--s4);align-items:center;padding:var(--s4) 0;border-top:2px solid var(--ink)}
+.proj:nth-child(even) .shot{order:2}
+.shot{position:relative;aspect-ratio:16/9;background:var(--ink);background-image:linear-gradient(rgba(255,255,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.12) 1px,transparent 1px);background-size:22px 22px;display:grid;place-items:center}
+.shot iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play{background:var(--paper);color:var(--ink);border:0;padding:.8rem 1.3rem;font:600 1rem var(--body);cursor:pointer}
+.play:hover{background:#fff}
+.play[disabled]{background:transparent;color:#C9D6E2;border:2px dashed #C9D6E2;cursor:default}
+.meta{color:var(--blue);font-weight:600;font-size:.95rem;margin-bottom:var(--s1)}
+.tools{color:var(--grey);font-size:.95rem}
+.flow{list-style:none;padding:0;margin:var(--s2) 0;display:flex;flex-wrap:wrap;gap:.25rem .5rem;font-size:.9rem}
+.flow li+li::before{content:"\203A";color:var(--blue);margin-right:.5rem}
+.grp{margin-top:var(--s3)}
+.grp h3{border-bottom:2px solid var(--ink);padding-bottom:var(--s1)}
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:var(--s3);margin-top:var(--s2)}
+.items article{background:var(--sheet);border-left:4px solid var(--blue);padding:var(--s2)}
+.items b{display:block}
+.tool-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:var(--s3);padding:0;list-style:none}
+.tool-list b{font:700 1.4rem var(--display);display:block}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:var(--s3)}
+.three div{border-top:5px solid var(--red);background:var(--sheet);padding:var(--s2)}
+ol.steps{padding-left:1.2rem}
+ol.steps li{margin-bottom:var(--s1);max-width:62ch}
+details{border-top:2px solid var(--ink);padding:var(--s2) 0;max-width:46rem}
+details:last-of-type{border-bottom:2px solid var(--ink)}
+summary{font:600 1.1rem var(--body);cursor:pointer}
+details p{margin:var(--s1) 0 0}
+.final{padding:var(--s5) 0}
+.final .wrap{background:var(--ink);color:var(--paper);padding:var(--s4) var(--s3)}
+.final h2{color:#fff}
+.final .btn{border-color:var(--paper);color:var(--paper)}
+.final .btn.main{background:var(--paper);color:var(--ink)}
+.final .btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+footer{padding:var(--s3) 0;color:var(--grey);font-size:.9rem}
+@media(max-width:800px){.proj{grid-template-columns:1fr;gap:var(--s2)}.proj:nth-child(even) .shot{order:0}}
+@media(prefers-reduced-motion:no-preference){.hero .tb{animation:rise .7s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><span class="who">Sobia Abdul-Ghaffar</span><a class="btn cta-wa" href="#contact">Message me on WhatsApp</a></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<h1>I build the automation behind the customer journey.</h1>
+<p class="lead">GoHighLevel, n8n and AI, connected into systems that run on their own. <span data-count>16</span> working builds for one company, every one with a video you can watch.</p>
+<div class="row"><a class="btn main cta-wa" href="#contact">Message me on WhatsApp</a><a class="btn cta-li" href="#contact">Connect on LinkedIn</a></div>
+<p class="note">Watch the work first. Then let's talk.</p>
+<dl class="tb">
+<div><dt>Systems built</dt><dd><span data-count>16</span></dd></div><div><dt>Company</dt><dd>Elite Home Renovations <span class="fill">[confirm: client or demo business]</span></dd></div><div><dt>Tools</dt><dd>GoHighLevel, n8n, Claude</dd></div><div><dt>Drawn by</dt><dd>Sobia, Karachi</dd></div>
+</dl>
+</div></section>
+
+<section id="journey"><div class="wrap">
+<h2>One company. The whole customer journey.</h2>
+<p>Most portfolios are a pile of unrelated demos. This one follows a single home renovation company, Elite Home Renovations <span class="fill">[confirm label: "a client" / "a demo business"]</span>, from the first enquiry to the five-star review. Each build below is one link in the chain.</p>
+<ol class="stages" id="stages"></ol>
+</div></section>
+
+<section id="featured"><div class="wrap">
+<h2>Six builds to watch first</h2>
+<div id="featuredList"></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+<h2>And the rest of the system</h2>
+<div id="moreList"></div>
+<p class="note">More builds coming.</p>
+</div></section>
+
+<section id="toolbox"><div class="wrap">
+<h2>What I build with</h2>
+<ul class="tool-list">
+<li><b>GoHighLevel</b>Funnels, CRM, pipelines, workflows, calendars, invoices</li>
+<li><b>n8n</b>Logic GoHighLevel cannot do alone: scoring, de-duplication, routing, scheduled reports</li>
+<li><b>Claude (Anthropic)</b>AI that answers from real company information</li>
+<li><b>Google Sheets</b>Supplier lists, report storage, dashboards</li>
+<li><b>Data analytics</b>SQL, Python, Tableau, Power BI, Looker Studio, GA4</li>
+</ul>
+</div></section>
+
+<section id="work"><div class="wrap">
+<h2>Who I work with</h2>
+<div class="three">
+<div><h3>Agencies</h3><p>You sold the client. I build the funnels, CRM and automations behind the scenes so you can keep selling.</p></div>
+<div><h3>Business owners</h3><p>Tell me where leads are slipping through. I'll build the system that catches them.</p></div>
+<div><h3>Teams hiring</h3><p>I'm open to remote, flexible automation roles. Everything above is the work sample.</p></div>
+</div>
+</div></section>
+
+<section id="process"><div class="wrap">
+<h2>How working with me goes</h2>
+<ol class="steps">
+<li><b>You message me</b> on WhatsApp or LinkedIn with a rough description of what's broken or needed.</li>
+<li><b>I come back with a short plan:</b> what I'd build, which tools, and how long.</li>
+<li class="fill">[Optional: we start with a small paid test task so you can judge the work first.]</li>
+<li><b>I build it, record a walkthrough video, and hand it over documented.</b></li>
+</ol>
+</div></section>
+
+<section id="about"><div class="wrap">
+<h2>About</h2>
+<p>I'm Sobia, based in Karachi. I have a Master's in Information Technology from NED University, a background in iOS development and a Google data analytics certification. Today I build GoHighLevel, n8n and AI systems for businesses and agencies.</p>
+<p>I like the backend: the part customers never see but always feel when it works. <span class="fill">[Add one personal line if you want: your why.]</span></p>
+<p>I'm in Pakistan time (PKT) and reply on WhatsApp. <span class="fill">[Add your typical response time and overlap hours with US/UK.]</span></p>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Questions</h2>
+<details><summary>Is Elite Home Renovations a real client?</summary><p class="fill">[Answer honestly. Suggested: "It's a client / demo business I used to build and test the full journey end to end, so you can see how the pieces connect."]</p></details>
+<details><summary>Do you only do GoHighLevel?</summary><p>No. GoHighLevel handles the customer and the pipeline. n8n and AI cover what it can't do by itself, such as lead scoring, de-duplication and supplier requests.</p></details>
+<details><summary>Can I see a build before we talk?</summary><p>Yes, that's the point of this page. Every project has a demo video.</p></details>
+<details><summary>What time zones do you work with?</summary><p class="fill">[Fill in: your overlap hours.]</p></details>
+<details><summary>Can we start small?</summary><p class="fill">[Fill in: only if you decide to offer a paid test task.]</p></details>
+<details><summary>How do I reach you fastest?</summary><p>WhatsApp.</p></details>
+</div></section>
+
+<section class="final" id="contact"><div class="wrap">
+<h2>Pick a video. Then tell me what you need built.</h2>
+<div class="row"><a class="btn main cta-wa" href="#contact">Message me on WhatsApp</a><a class="btn cta-li" href="#contact">Connect on LinkedIn</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">&copy; Sobia Abdul-Ghaffar. Karachi, Pakistan.</div></footer>
+
+<script>
+/* ============ EDIT THIS BLOCK ============ */
+var CONFIG = {
+  whatsapp: "923XXXXXXXXX",              // country code + number, digits only, e.g. 923001234567
+  linkedin: "https://www.linkedin.com/in/YOUR-NAME"
+};
+var STAGES = ["Get leads", "Book visits", "Quote and close", "Deliver the job", "Grow"];
+/* video: paste the YouTube link between the quotes. Leave "" until it is uploaded.
+   featured: true = big row at the top, false = small list.  stages: numbers from STAGES above (0 = Get leads). */
+var PROJECTS = [
+ {featured:true, title:"Lead-to-Site-Visit System", stages:[0,1], tools:"GoHighLevel", video:"",
+  text:"A homeowner lands on the page, fills in an estimate form, gets a welcome email and books a free site visit. Every step after the form happens automatically.",
+  flow:["Landing page","Estimate form","Contact + tag","Welcome email + owner alert","Site visit calendar","Pipeline: Site Visit Booked"]},
+ {featured:true, title:"Estimate \u2192 Deposit \u2192 Deal Won", stages:[2], tools:"GoHighLevel", video:"",
+  text:"After the site visit, the homeowner gets an estimate. When they accept, a deposit invoice goes out. When the deposit is paid, the deal is marked Won and onboarding starts, with nobody chasing anyone."},
+ {featured:true, title:"Lead Intake, De-duplication and Routing", stages:[0], tools:"n8n, GoHighLevel", video:"",
+  text:"Quote requests arrived by email and phone and got lost. The owner forwarded each one by hand, the same customer appeared twice, and nobody followed up when a customer did not answer. I built two n8n workflows that fix all four problems."},
+ {featured:true, title:"Supplier Quote Requests After a Site Visit", stages:[2], tools:"n8n, GoHighLevel, Google Sheets", video:"",
+  text:"When an opportunity reaches Site Visit Done, the right suppliers for that project type automatically get a quote request with the project details. The team sees in GoHighLevel that requests have gone out and gets reminded to chase prices. The supplier list lives in a Google Sheet, so n8n connects the two systems that never talked to each other."},
+ {featured:true, title:"AI Chatbot That Only Answers From Company Facts", stages:[0], tools:"Claude (Anthropic), n8n [confirm tools]", video:"",
+  text:"Homeowners ask the same questions every night: permits, timelines, what happens at a site visit. A chatbot with no facts will guess, and a guessed price or permit promise costs money and trust. This one answers from the company's own information instead of improvising."},
+ {featured:true, title:"Owner Dashboard and Reports, Built From an Empty Account", stages:[4], tools:"GoHighLevel [add: Google Sheets / other tools used]", video:"",
+  text:"Starting from a blank account, I built the owner's dashboard and reports so the numbers that matter are visible in one place."},
+ {title:"Lead Scoring", stages:[0], tools:"n8n, GoHighLevel", video:"",
+  text:"30+ weekly leads from Facebook and the website all look the same in GoHighLevel, so a PKR 3M kitchen remodel starting next month sat in the queue behind a PKR 200k paint job \"maybe next year.\" GHL cannot add up points across several fields, so n8n does the scoring."},
+ {title:"AI Website Receptionist", stages:[0], tools:"[add tools]", video:"",
+  text:"An AI receptionist on the Elite Home Renovations website. [Add one line: what it does and tools]"},
+ {title:"AI Lead Intake and Routing", stages:[0], tools:"[add tools]", video:"",
+  text:"[Add one line: what it does and tools]"},
+ {title:"Enquiry Nurture Emails", stages:[1], tools:"GoHighLevel", video:"",
+  text:"Homeowners who enquire but do not book get a short series of helpful emails until they book a site visit."},
+ {title:"Site Visit Reminders and No-Show Recovery", stages:[1], tools:"GoHighLevel", video:"",
+  text:"Confirmations and reminders for booked visits, a reschedule email for no-shows, and completed visits move forward in the pipeline."},
+ {title:"Signed-Job Onboarding", stages:[3], tools:"GoHighLevel", video:"",
+  text:"When a homeowner signs, they get a welcome email and a preferences form, the project manager gets tasks, and the job moves into the Jobs pipeline."},
+ {title:"Stage-Change Updates", stages:[3], tools:"GoHighLevel", video:"",
+  text:"Every time a job moves stage, the homeowner gets an update email and the team gets a task. Homeowners never have to chase for news."},
+ {title:"Review Requests with Smart Routing", stages:[4], tools:"GoHighLevel", video:"",
+  text:"After a completed job, homeowners rate the work. Happy ones get the Google review link; unhappy ones go to the owner first."},
+ {title:"Seasonal Offer to an Old Contact List", stages:[4], tools:"GoHighLevel", video:"",
+  text:"Import an old list and send a seasonal offer. Anyone who clicks is tagged, invited to book and added to the pipeline."},
+ {title:"Daily Sales Report", stages:[4], tools:"n8n, GoHighLevel, Google Sheets", video:"",
+  text:"Every morning at 8:00 AM, n8n reads the pipeline from GoHighLevel, counts deals per stage, saves the numbers to a Google Sheet and emails the owner a one-screen summary."}
+];
+/* ============ END OF EDIT BLOCK ============ */
+
+(function () {
+  function fill(s) { return String(s).replace(/\[([^\]]+)\]/g, '<mark class="todo">[$1]</mark>'); }
+  function ytId(u) {
+    var m = String(u).match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);
+    return m ? m[1] : "";
+  }
+  function stageText(p) { return p.stages.map(function (i) { return STAGES[i]; }).join(" and "); }
+
+  var wa = /X/.test(CONFIG.whatsapp) ? "" : "https://wa.me/" + CONFIG.whatsapp.replace(/\D/g, "");
+  var li = /YOUR-NAME/.test(CONFIG.linkedin) ? "" : CONFIG.linkedin;
+  document.querySelectorAll(".cta-wa").forEach(function (a) { if (wa) { a.href = wa; a.target = "_blank"; a.rel = "noopener"; } });
+  document.querySelectorAll(".cta-li").forEach(function (a) { if (li) { a.href = li; a.target = "_blank"; a.rel = "noopener"; } });
+
+  document.querySelectorAll("[data-count]").forEach(function (e) { e.textContent = PROJECTS.length; });
+  document.querySelectorAll(".fill").forEach(function (e) { e.innerHTML = fill(e.innerHTML); });
+
+  var counts = STAGES.map(function (s, i) {
+    return PROJECTS.filter(function (p) { return p.stages.indexOf(i) > -1; }).length;
+  });
+  document.getElementById("stages").innerHTML = STAGES.map(function (s, i) {
+    return "<li><b>" + s + "</b>" + counts[i] + (counts[i] === 1 ? " build" : " builds") + "</li>";
+  }).join("");
+
+  var feat = PROJECTS.filter(function (p) { return p.featured; });
+  document.getElementById("featuredList").innerHTML = feat.map(function (p, n) {
+    var id = ytId(p.video);
+    var flow = p.flow ? '<ul class="flow">' + p.flow.map(function (f) { return "<li>" + f + "</li>"; }).join("") + "</ul>" : "";
+    var shot = id
+      ? '<button class="play" type="button" data-yt="' + id + '" aria-label="Play demo video: ' + p.title + '">Watch the demo</button>'
+      : '<button class="play" type="button" disabled>Demo video coming soon</button>';
+    return '<article class="proj"><div class="shot">' + shot + '</div><div><p class="meta">' + stageText(p) + "</p><h3>" + p.title +
+      "</h3><p>" + fill(p.text) + '</p><p class="tools">Tools: ' + fill(p.tools) + "</p>" + flow + "</div></article>";
+  }).join("");
+
+  document.getElementById("featuredList").addEventListener("click", function (e) {
+    var b = e.target.closest("[data-yt]");
+    if (!b) return;
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + b.getAttribute("data-yt") + "?autoplay=1&rel=0";
+    f.title = "Demo video";
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    b.parentNode.replaceChild(f, b);
+  });
+
+  var more = PROJECTS.filter(function (p) { return !p.featured; });
+  document.getElementById("moreList").innerHTML = STAGES.map(function (s, i) {
+    var items = more.filter(function (p) { return p.stages[0] === i; });
+    if (!items.length) return "";
+    return '<div class="grp"><h3>' + s + '</h3><div class="items">' + items.map(function (p) {
+      var id = ytId(p.video);
+      var link = id ? '<a href="https://www.youtube.com/watch?v=' + id + '" target="_blank" rel="noopener">Watch the demo</a>' : '<span class="note">Demo video coming soon</span>';
+      return "<article><b>" + p.title + "</b><p>" + fill(p.text) + '</p><p class="tools">Tools: ' + fill(p.tools) + "</p>" + link + "</article>";
+    }).join("") + "</div></div>";
+  }).join("");
+})();
+</script>
+</body>
+</html>
